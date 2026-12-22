@@ -1,0 +1,37 @@
+[
+  {
+    "key": "noteblocks",
+    "name": "Music Cubes",
+    "preset": "Note Block Night"
+  },
+  {
+    "key": "midnight",
+    "name": "Midnight",
+    "preset": ""
+  },
+  {
+    "key": "ocean",
+    "name": "Ocean",
+    "preset": ""
+  },
+  {
+    "key": "dusk",
+    "name": "Dusk",
+    "preset": ""
+  },
+  {
+    "key": "forest",
+    "name": "Forest",
+    "preset": ""
+  },
+  {
+    "key": "violet",
+    "name": "Violet",
+    "preset": ""
+  },
+  {
+    "key": "charcoal",
+    "name": "Charcoal",
+    "preset": ""
+  }
+]

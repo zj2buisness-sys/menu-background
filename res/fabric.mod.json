@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "loopmenumusic",
+  "version": "2.1.1",
+  "name": "Menu Background",
+  "description": "Your own main menu: pick a wallpaper (GIF, PNG or JPG) and a song (MP3 or OGG), save the pair as a preset, and switch with one click.",
+  "license": "LGPL-2.1-or-later (MP3 decoder: JLayer; see LICENSE-JLayer.txt)",
+  "contact": {},
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.loopmenu.music.MenuMusicClient"],
+    "modmenu": ["dev.loopmenu.music.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-resource-loader-v1": "*",
+    "fabric-screen-api-v1": "*"
+  },
+  "suggests": { "modmenu": "*" }
+}
